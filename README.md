@@ -1,8 +1,6 @@
 # Todo
-- [ ] More distro
-- [ ] Configuration
-- [ ] Packages
+- [x] Configuration
 - [ ] WM
 - [ ] Terminal
 - [ ] Locale
-- [ ] Refactor
+- [x] Refactor
